@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block titulo %}Mi Tarea de Perfil{% endblock %}
+
+{% block contenido %}
+    <h1>Perfil de {{ nombre }}</h1>
+    <p>Profesión: {{ titulo }}</p>
+    
+    <h3>Mis Habilidades:</h3>
+    <ul>
+        {% for habilidad in habilidades %}
+            <li>{{ habilidad }}</li>
+        {% endfor %}
+    </ul>
+{% endblock %}

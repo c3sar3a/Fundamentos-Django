@@ -28,3 +28,15 @@ def temario(request):
 def pato(request):
     return HttpResponse("Cuac Cuac 🪿")
 
+def perfil_estudiante(request):
+    # DICCIONARIO DE DATOS
+    datos = {
+        "nombre": "César Quispe",
+        "titulo": "Ingeniero Mecánico y de Software",
+        "edad": 35,
+        "habilidades": ["Python 😬", "Django 😬", "Electrónica 👍", "Energías Renovables 👍", "Gestión de Proyectos 🙌"],
+        "activo": True,
+    }
+    
+    
+    return render(request, "inicio/perfil.html", datos)

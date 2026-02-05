@@ -7,4 +7,7 @@ urlpatterns = [
     path("temario/", views.temario, name="temario"),
 
     path("pato", views.pato, name="pato"),
+
+    path("perfil/", views.perfil_estudiante, name="perfil"),
+    
 ]
